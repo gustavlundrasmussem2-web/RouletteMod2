@@ -1,4 +1,4 @@
-package com.example.mixin;
+package com.github.gustavlundrasmussem2-web.roulettemod2.mixin;
 
 import net.minecraft.client.gui.GuiMainMenu;
 import org.spongepowered.asm.mixin.Mixin;
